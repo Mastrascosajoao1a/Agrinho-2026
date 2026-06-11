@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #a5d6a7;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.simulator {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.simulator label {
+    display: block;
+    margin-top: 15px;
+}
+
+.simulator input, .simulator select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.simulator button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #66bb6a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.simulator button:hover {
+    background-color: #43a047;
+}
+
+.result {
+    margin-top: 20px;
+    font-weight: bold;
+}
